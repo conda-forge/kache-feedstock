@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.5.0"
+  version: "2.5.1"
 
 package:
   name: kache
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/kunobi-ninja/kache/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 1aae3ff6e843ccb072f5f5b6794609bde438d821cf9f702e404ee906be18b25e
+  sha256: fa718ce9d7cdd2cb4f4f56d1a90ebea8345edfd02ff7f276ab0a3242310d2c32
 
 build:
   number: 0
